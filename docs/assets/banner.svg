@@ -1,24 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Study Buddy</title><desc id="desc">A student planning spread illustrates the repository's notes generator, timetable, and pinned tasks, with its available AI assistant.</desc>
-<rect width="1200" height="300" rx="16" fill="#f3e9d7"/>
-<path d="M0 0H1200V300H0Z" fill="#eee2cb"/>
-<g transform="translate(25 20) rotate(-3 210 125)">
-<path d="M5 6H414V260H5Z" fill="#c8b99f" opacity=".6"/><rect width="409" height="254" rx="8" fill="#fffaf0"/>
-<path d="M34 0V254" stroke="#f1b0a2" stroke-width="2"/>
-<g stroke="#deded5"><path d="M35 48H409M35 75H409M35 102H409M35 129H409M35 156H409M35 183H409M35 210H409M35 237H409"/></g>
-<g font-family="sans-serif" fill="#403746"><text x="48" y="38" font-size="21" font-weight="bold">Notes Generator</text><text x="48" y="70" font-size="16">Input: lecture slides / PDF</text><path d="M48 90H375" stroke="#e5b56a" stroke-width="13" stroke-linecap="round" opacity=".5"/><text x="48" y="96" font-size="17" font-weight="bold">Core concepts</text><text x="48" y="124" font-size="15">• Definitions and examples</text><text x="48" y="151" font-size="15">• Structured Markdown notes</text><text x="48" y="178" font-size="15">• Organize into course folders</text><rect x="48" y="193" width="144" height="32" rx="5" fill="#e5ebd4"/><text x="120" y="214" text-anchor="middle" font-size="14" fill="#4b654f">Notes Library</text></g>
+<title id="title">Study Buddy</title><desc id="desc">An inviting overhead study table with an open lined notebook, violet pen, and a warm cup of tea in a softly illuminated corner.</desc>
+<defs><radialGradient id="desk" cx="76%" cy="45%" r="80%"><stop stop-color="#424256"/><stop offset="1" stop-color="#242424"/></radialGradient><linearGradient id="pages" x2="1" y2="0"><stop stop-color="#e7dfc5"/><stop offset=".45" stop-color="#fff8e5"/><stop offset=".51" stop-color="#ddd3b8"/><stop offset=".57" stop-color="#fff8e5"/><stop offset="1" stop-color="#eae1c9"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="url(#desk)"/>
+<path d="M0 41H1200M0 128H1200M0 215H1200" stroke="#9292a8" stroke-opacity=".12"/>
+<ellipse cx="892" cy="177" rx="301" ry="129" fill="#15151c" opacity=".45"/>
+<g transform="translate(797 147) rotate(-11) scale(.87)">
+<path d="M-153-98Q-78-120 0-90 75-120 154-98V119Q72 97 0 125-70 98-153 119Z" fill="#12121d" transform="translate(7 10)" opacity=".7"/>
+<path d="M-157-103Q-78-125 0-95 75-125 158-103V122Q72 100 0 130-70 101-157 122Z" fill="#6367b9" stroke="#a4a7dd" stroke-width="1.5"/>
+<path d="M-148-108Q-79-128 0-96 76-128 149-108V113Q72 91 0 120-70 92-148 113Z" fill="url(#pages)" stroke="#e1d7c0" stroke-width="2.5"/>
+<path d="M0-96V120" stroke="#9e927b" stroke-width="1.6"/>
+<g fill="none" stroke="#acb0b9" stroke-width="1.4" opacity=".79"><path d="M-137-83Q-72-103-13-78M-137-57Q-72-77-13-52M-137-31Q-72-51-13-26M-137-5Q-72-25-13 0M-137 21Q-72 1-13 26M-137 47Q-72 27-13 52M-137 73Q-72 53-13 78M13-78Q73-103 137-83M13-52Q73-77 137-57M13-26Q73-51 137-31M13 0Q73-25 137-5M13 26Q73 1 137 21M13 52Q73 27 137 47M13 78Q73 53 137 73"/></g>
+<path d="M-130-70Q-82-83-26-61" stroke="#c4c2f4" stroke-width="13" stroke-linecap="round" opacity=".85"/><path d="M-128-68Q-83-80-31-60" stroke="#5e6498" stroke-width="3" stroke-linecap="round"/>
+<g stroke="#817a9b" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-128-39Q-94-48-69-43M-128-13Q-90-22-44-10M-128 13Q-101 8-77 11M27-42Q66-56 121-38M27-15Q55-27 96-21M27 12Q76-2 121 10"/></g>
+<path d="M78 100V127L87 120 96 127V97" fill="#8e90dd"/>
 </g>
-<g transform="translate(452 38)">
-<text x="142" y="54" text-anchor="middle" font-family="serif" font-size="57" font-weight="bold" fill="#403746">Study</text><text x="142" y="108" text-anchor="middle" font-family="serif" font-size="57" font-weight="bold" fill="#403746">Buddy</text>
-<path d="M10 124C75 116 156 138 284 121" stroke="#bd7b61" stroke-width="5" fill="none" stroke-linecap="round"/>
-<text x="142" y="163" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#4d4550">Make study time</text><text x="142" y="189" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#4d4550">easier to organize.</text>
-<rect x="59" y="211" width="168" height="28" rx="14" fill="#5e5a82"/><text x="143" y="231" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="15">Isabella AI assistant</text>
-</g>
-<g transform="translate(783 18) rotate(3 192 125)">
-<rect x="4" y="5" width="384" height="146" rx="8" fill="#c4b299" opacity=".7"/><rect width="384" height="146" rx="8" fill="#f9f7f0"/>
-<g fill="#403746" font-family="sans-serif"><text x="15" y="27" font-size="18" font-weight="bold">Weekly timetable</text><g font-size="13" text-anchor="middle"><text x="70" y="50">Mon</text><text x="136" y="50">Tue</text><text x="202" y="50">Wed</text><text x="268" y="50">Thu</text><text x="334" y="50">Fri</text></g></g><path d="M36 56H368M36 89H368M36 122H368M37 56V137M103 56V137M169 56V137M235 56V137M301 56V137M367 56V137" stroke="#e4ddcb" fill="none"/>
-<rect x="41" y="59" width="58" height="26" rx="4" fill="#d9d8e8"/><rect x="174" y="92" width="58" height="26" rx="4" fill="#e8c8b1"/><rect x="306" y="59" width="58" height="26" rx="4" fill="#d5e4c4"/><rect x="107" y="92" width="58" height="26" rx="4" fill="#d5e4c4"/>
-<g transform="translate(38 158)">
-<rect width="300" height="92" rx="7" fill="#e6cd8b"/><circle cx="150" cy="4" r="5" fill="#a85248"/>
-<g font-family="sans-serif" fill="#4b4434"><text x="15" y="27" font-size="19" font-weight="bold">Pinned todos</text><rect x="15" y="39" width="12" height="12" rx="2" fill="none" stroke="#4b4434"/><path d="M16 45 21 50 29 40" stroke="#4a7054" fill="none" stroke-width="2"/><text x="36" y="50" font-size="15">Read lecture notes</text><rect x="15" y="62" width="12" height="12" rx="2" fill="none" stroke="#4b4434"/><text x="36" y="74" font-size="15">Finish assignment</text></g>
-</g></g></svg>
+<g transform="translate(1044 92)"><ellipse cy="16" rx="75" ry="69" fill="#1b1a23" opacity=".5"/><circle r="69" fill="#77758f" stroke="#c2bed5" stroke-width="3"/><circle r="48" fill="#c8c7da" stroke="#deddeb" stroke-width="3"/><circle r="37" fill="#78523c"/><path d="M-20 9Q-4-12 19 3" fill="none" stroke="#b98b63" stroke-width="3" stroke-linecap="round"/><path d="M45-10H61Q74-7 72 8 67 20 48 17" fill="none" stroke="#cbc8db" stroke-width="9"/></g>
+<g transform="translate(1081 221) rotate(-23)"><rect x="-100" y="-7" width="200" height="14" rx="7" fill="#999de5"/><path d="M100-7L120 0 100 7Z" fill="#e0dfec"/><path d="M115-2L120 0 115 2Z" fill="#313047"/><rect x="-102" y="-9" width="55" height="18" rx="8" fill="#5b5fbe"/></g>
+<text x="52" y="145" font-family="Georgia,serif" font-size="89" font-weight="bold" letter-spacing="-4" fill="#f7f0df">Study Buddy</text>
+<text x="58" y="195" font-family="sans-serif" font-size="27" fill="#d0cdec">A little more order in every study day.</text>
+</svg>
