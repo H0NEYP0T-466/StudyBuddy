@@ -1,4 +1,6 @@
-# Study Buddy 🎓
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Study Buddy — AI study notes • Tasks and timetables">
+</h1>
 
 <p align="center">
   <img src="https://img.shields.io/github/license/H0NEYP0T-466/StudyBuddy?style=for-the-badge&color=blue" alt="License">
